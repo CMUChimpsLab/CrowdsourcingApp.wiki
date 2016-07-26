@@ -21,3 +21,5 @@ auth: ^9.0.2
 
 ## Crashlytics
 ^2.6.1
+
+[Back](https://github.com/CMUChimpsLab/CrowdsourcingApp/wiki/)
