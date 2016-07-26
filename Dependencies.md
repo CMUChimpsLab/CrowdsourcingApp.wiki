@@ -1,7 +1,10 @@
 ## Google Play Services
 maps: ^9.0.2
+
 location: ^9.0.2
+
 gym: ^9.0.2
+
 auth: ^9.0.2
 
 ## Support Libraries
