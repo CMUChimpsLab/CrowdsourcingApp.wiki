@@ -1,4 +1,3 @@
-##Activities##
 ####BaseGoogleApiActivity####
 * Base activity for all activities that need to use a GoogleApiClient
 
