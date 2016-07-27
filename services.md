@@ -18,3 +18,5 @@
 
 ####GeofenceIntentService####
 * Listens for location change and calculates enter events for tasks
+
+[Back](https://github.com/CMUChimpsLab/CrowdsourcingApp/wiki/)
