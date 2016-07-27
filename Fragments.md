@@ -14,3 +14,5 @@
 ####UserInfoFragment####
 * Parent: MainActivity
 * Displays user information, created tasks and answers
+
+[Back](https://github.com/CMUChimpsLab/CrowdsourcingApp/wiki/)
