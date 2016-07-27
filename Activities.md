@@ -15,6 +15,8 @@
 * Displays app tutorial and introduction
 * Log user in and talks to server
 
+[Back](https://github.com/CMUChimpsLab/CrowdsourcingApp/wiki/)
+
 ####MainActivity####
 * Nearby Tasks - left tab: displays available tasks, activated or not
 * My Info - right tab: displays user's own tasks, responses and information
