@@ -6,3 +6,8 @@
 
 ####FetchAddressIntentService####
 * Listens for and parses address intent and send back
+
+####GcmInstanceIDListenerService####
+* Monitors the change in GCM token
+
+####GcmMessageListenerService####
