@@ -17,5 +17,14 @@
 * Log user in and talks to server
 
 ####MainActivity####
-* Nearby Tasks
-* My Info
+* Nearby Tasks - left tab: displays available tasks, activated or not
+* My Info - right tab: displays user's own tasks, responses and information
+
+####TaskCompleteActivity####
+* Answers tasks and submits to server
+
+####TaskCreateActivity####
+* Creates a task and submits to server
+
+####TaskInfoActivity####
+* Displays other people's response to user's own tasks
